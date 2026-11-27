@@ -1,0 +1,49 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials/
+secrets/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup files
+*_backup.py
+*.bak
+
+# Webcam recordings and personal media
+recordings/
+screenshots/
+captures/
+*.mp4
+*.avi
+*.mov
+
+# ASL training datasets
+asl/data/
+asl/*.csv
+
+# Trained models
+*.joblib
+*.task
+
+# Temporary files
+*.log
+temp/
