@@ -84,6 +84,32 @@ Core computer vision applications demonstrating hand landmark detection and gest
 - Gesture identification
 - Real-time visual feedback
 
+### Shadow Vanish Jutsu
+
+A Naruto-inspired interactive visual effect using real-time hand gesture recognition and computer vision.
+
+**Features**
+- Two-handed ninja hand sign recognition
+- Gesture-controlled disappearance and reappearance
+- Animated smoke particle effects
+- Background replacement
+- Real-time hand tracking using MediaPipe
+
+**Controls**
+
+| Control | Action |
+|---|---|
+| B | Capture empty background |
+| Ninja hand sign | Activate jutsu |
+| V | Manual disappearance or reappearance |
+| Q | Quit |
+
+**Run the application**
+
+```bash
+python ninja_jutsu.py
+```
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
